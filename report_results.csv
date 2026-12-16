@@ -1,0 +1,4 @@
+policy,weighted_wait,penalty_patient_rate,cumulative_reward,treated
+DQN,21533,0.71,-1320,17.20
+Longest wait first,28701.17,0.83,-1210.71,17.30
+Highest acuity first,43862.35,0.83,-1538.70,16.50
